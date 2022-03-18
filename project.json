@@ -1,0 +1,16 @@
+{
+  "name": "日语课堂-50音-「か」行的副本",
+  "description": "",
+  "version": "0.0.3",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/e582cfb7/wqc8bMIAbUxAXUXfy-iid.svg"
+}
