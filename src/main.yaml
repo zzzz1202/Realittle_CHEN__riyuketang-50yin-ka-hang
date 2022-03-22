@@ -18,6 +18,15 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - 点击下方卡片，测测你的50音水平
+        - |
+          <div>
+          <ruby><rb>日本語</rb><rt>ni(ho n)go</rt></ruby>
+          <ruby><rb>が</rb><rt>ga</rt></ruby>
+          <ruby><rb>上手</rb><rt>(jo u)zu</rt></ruby>
+          <ruby><rb>になりたい</rb><rt>ni na ri ta i</rt></ruby>
+          </div>
+          <div>ni ho n go ga jo u zu ni na ri ta i</div>
+          <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1&.mp3" controls autoplay/>
         
     - 卡片:
         必读: 是
