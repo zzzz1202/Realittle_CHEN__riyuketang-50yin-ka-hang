@@ -40,7 +40,7 @@ $schema: Dialog
           <script>
           function showInput(){
               var value = document.getElementById("textId").value;
-              document.getElementById("demo").innerHTML = "你输入了：" + value;
+              document.getElementById("demo").innerHTML = "1" ;
           }
           </script>
 
@@ -58,12 +58,11 @@ $schema: Dialog
           になりたい
           </div>
           <input id="textId"/>
-          <button type="button" onclick="var value = document.getElementById("textId").value; document.getElementById("demo").innerHTML = "你输入了：" + value;">Click Me!</button>
+          <button type="button" onclick="document.getElementById("demo").innerHTML = "你输入了：" + document.getElementById("textId").value">Click Me!</button>
 
           <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1.15&.mp3" controls autoplay/>
+          
         - |
-          <h2>我的第一段 JavaScript</h2>
-
           <button type="button"
           onclick="document.getElementById('demo').innerHTML = Date()">
           点击这里来显示日期和时间
@@ -72,7 +71,7 @@ $schema: Dialog
           <p id="demo"></p>
 
         - |
-          <p id="demo">JavaScript 能够改变 HTML 内容。</p>
+          <p id="demo1">JavaScript 能够改变 HTML 内容。</p>
 
           <button type="button" onclick='document.getElementById("demo").innerHTML = "Hello JavaScript!"'>点击我！</button>
 
@@ -101,6 +100,40 @@ $schema: Dialog
 
           </body>
           </html>
+    - 沙盒: 
+        代码: |
+          from IPython.display import display, HTML
+
+          html = '''
+            <!DOCTYPE html>
+            <html>
+            <body>
+
+            <input name="money" type="number" placeholder="税前工资"><br>
+            <button onclick="calc()">计算</button>
+            <div></div>
+
+            <script>
+            function calc() {
+                // Math.random()
+                // Math.floor()
+                var input = document.getElementsByName('money')[0]
+                // 获取输入框中的数据
+                value  =input.value
+                // 转换成整数parseInt()或者小数parseFloat()
+                value = parseInt(value)
+                // 计算五险一金,计算税额 显示缴纳税额/五险一金/到手工资
+                document.getElementsByTagName('div')[0].innerText = '税后工资:'+(value*0.8)
+            }
+            </script>
+
+            </body>
+            </html>
+          '''
+
+          display(HTML(html))
+
+
 
     - 卡片:
         必读: 是
