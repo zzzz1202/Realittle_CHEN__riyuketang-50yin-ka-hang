@@ -74,16 +74,16 @@ $schema: Dialog
 
         - |
           <button type="button"
-          onclick="document.getElementById('demo').innerHTML = Date()">
+          onclick="document.getElementById('demo2').innerHTML = Date()">
           点击这里来显示日期和时间
           </button>
 
-          <p id="demo"></p>
+          <p id="demo2"></p>
 
         - |
           <p id="demo1">JavaScript 能够改变 HTML 内容。</p>
 
-          <button type="button" onclick='document.getElementById("demo").innerHTML = "<u>Hello JavaScript!</u>"'>点击我！</button>
+          <button type="button" onclick='document.getElementById("demo2").innerHTML = "<u>Hello JavaScript!</u>"'>点击我！</button>
 
         - |
           <!DOCTYPE html>
