@@ -18,6 +18,12 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - |
+          <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"/>             
+          <div><span id="start" onclick="日本語.play()">开始</span></div>
+          <div style="width: 100%;text-align: center;"><span style="cursor: pointer;" id="stop">暂停</span></div>
+          
+
+        - |
           ### 请问「わ」的罗马音是？
 
           - 请在四个选项中，点击正确选项
