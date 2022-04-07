@@ -18,6 +18,16 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - |
+          `请在下方输入日文，并点击播放键`
+          <div>
+          <input type="text" id="ruomu"/>
+          <button onclick="document.getElementById('demo').src = 'https://dict.youdao.com/dictvoice?audio=' + document.getElementById('ruomu').value + '&le=jap&type=2';demo.play()">【点我播放】</button>
+          </div>
+
+          <div><audio id="demo" controls/></div>
+
+
+        - |
           <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"/>             
           <div><span id="start" onclick="日本語.play()">开始</span></div>
           <div style="width: 100%;text-align: center;"><span style="cursor: pointer;" id="stop">暂停</span></div>
