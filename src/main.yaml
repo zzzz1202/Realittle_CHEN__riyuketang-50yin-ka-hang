@@ -20,11 +20,11 @@ $schema: Dialog
         - |
           `请在下方输入日文，并点击播放键`
           <div>
-          <input type="text" id="ruomu"/>
-          <button onclick="document.getElementById('demo').src = 'https://dict.youdao.com/dictvoice?audio=' + document.getElementById('ruomu').value + '&le=jap&type=2';demo.play()">【点我播放】</button>
+          <input type="text" id="文字入力"/>
+          <button onclick="document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + document.getElementById('文字入力').value + '&le=jap&type=2';demo.play()">【点我播放】</button>
           </div>
 
-          <div><audio id="demo" controls/></div>
+          <div><audio id="音声合成" controls/></div>
 
 
         - |
