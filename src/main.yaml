@@ -16,7 +16,17 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
-        - hi, 我是若木娘。咱们又见面了~ #对话格式
+        - hi, 我是若木娘。咱们又见面了~
+
+        名词解释:
+        - 名词: 若木娘
+          解释: |
+            若木日语社的吉祥物
+            <audio src="https://dict.youdao.com/dictvoice?audio=大家好，我是若木娘，是日语社的吉祥物&le=cn&type=2" controls/>
+            
+    - 发言:
+        谁: 若木娘  #人物一定要对应上方人物列表中的人物
+        说:
         - |
           <a name="文字入力と音声合成"></a>
           `1.如需更新音频，请修改输入框文本，确认语种后点【更新】`
@@ -94,21 +104,36 @@ $schema: Dialog
         说: 
         - |
          <div>
-          <ruby><rb>日本語</rb><rt>ni(ho n)go</rt></ruby>
+          日本語
           <ruby><rb>が</rb><rt>ga</rt></ruby>
-          <ruby><rb>上手</rb><rt>(jo u)zu</rt></ruby>
-          <ruby><rb>になりたい</rb><rt>ni na ri ta i</rt></ruby>
-          </div>
-
-          <div>
-          <ruby><rb>日本語</rb><rt>にほんご</rt></ruby>
-          が
-          <ruby><rb>上手</rb><rt>じょうず</rt></ruby>
-          になりたい
+          上手
+          <ruby><rb>に</rb><rt>ni</rt></ruby>
+          <ruby><rb>なりたい</rb><rt>na ri ta i</rt></ruby>
           </div>
 
           <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1.15&.mp3" controls/>
 
+        名词解释:
+
+        - 名词: 日本語
+          解释: | 
+            - 数字式：0
+            - 罗马音：ni ho n go
+            - 假名标音：にほんご
+            - 音节数：4
+            <audio src="https://dict.youdao.com/dictvoice?audio=日本語&le=jp&type=2" controls/>
+
+        - 名词: 上手
+          解释: | 
+            - 数字式：③
+            - 罗马音：jo u zu
+            - 假名标音：じょうず
+            - 音节数：3
+            <audio src="https://dict.youdao.com/dictvoice?audio=上手&le=jp&type=2" controls/>
+
+    - 发言:
+        谁: 若木娘 
+        说: 
         - |
           <div>
           <a href="#文字入力と音声合成" onclick="
