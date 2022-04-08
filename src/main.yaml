@@ -120,7 +120,7 @@ $schema: Dialog
             mojiInput.lang = 'jp';
             mojiInput.name = '日本語'; 
             mojiInput.placeholder = '请输入语种：' + mojiInput.name;
-            alert('已跳转至【语音合成】处');
+            alert('已跳转至【语音合成】处\n\n直接点【更新】键即可播放：\n'+ mojiInput.value);
             var get_lang = document.getElementById('get_lang');
             get_lang.options[0].selected = true;
           ">
