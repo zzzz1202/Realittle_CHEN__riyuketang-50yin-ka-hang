@@ -33,7 +33,7 @@ $schema: Dialog
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
-          【<u>更新</u>】
+          <strong style="color:red">【<u>更新</u>】</strong>
           </button>
           </div>
 
@@ -106,10 +106,8 @@ $schema: Dialog
           <ruby><rb>上手</rb><rt>じょうず</rt></ruby>
           になりたい
           </div>
-          <input id="textId"/>
-          <button type="button" onclick="showInput()">Click Me!</button>
 
-          <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1.15&.mp3" controls autoplay/>
+          <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1.15&.mp3" controls/>
 
         - |
           <div>
