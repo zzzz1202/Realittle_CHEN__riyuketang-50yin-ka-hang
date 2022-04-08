@@ -23,6 +23,7 @@ $schema: Dialog
           <input type="text" id="文字入力" placeholder="请输入你想听的日语文本" 
           value="日本語クラスへようこそ" />
 
+
           <button onclick="
           var mojiInput = document.getElementById('文字入力').value;
 
@@ -31,10 +32,20 @@ $schema: Dialog
           音声合成.play();
 
           document.getElementById('文字出力').innerHTML = '<em>下方音频为：</em><strong><u>' + mojiInput + '</u></strong>';
+
+          
           ">【点我播放】</button>
           </div>
+          - <form>
+          <label>请选择语言</label>
+              <select>
+                <option value="jp">日语</option>
+                <option value="cn">汉语</option>
+                <option value="en">英语</option>
+              </select>
+          </form>
 
-          <p id="文字出力"></p>
+          <p id="文字出力"><em>下方音频为：</em><strong><u>　　　　　</u></strong></p>
           <div><audio id="音声合成" controls autoplay/></div>
 
         - |
