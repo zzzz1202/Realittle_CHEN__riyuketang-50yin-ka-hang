@@ -24,16 +24,8 @@ $schema: Dialog
           <button onclick="document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + document.getElementById('文字入力').value + '&le=jap&type=2';音声合成.play()">【点我播放】</button>
           </div>
 
-          <div><audio id="音声合成" controls/></div>
+          <div><audio id="音声合成" controls autoplay/></div>
 
-        - |
-          `请在下方输入日文，并点击播放键`
-          <div>
-          <input type="text" id="文字入力"/>
-          <button onclick="音声合成.src = 'https://dict.youdao.com/dictvoice?audio=' + 文字入力.value + '&le=jap&type=2';音声合成.play()">【点我播放】</button>
-          </div>
-
-          <div><audio id="音声合成" controls/></div>
 
         - |
           <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"/>             
