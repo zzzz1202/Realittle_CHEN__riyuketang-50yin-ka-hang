@@ -19,7 +19,7 @@ $schema: Dialog
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - |
           <a name="文字入力と音声合成"></a>
-          `1.如需更新音频，请修改输入框文本，确认语种后点【播放/更新】`
+          `1.如需更新音频，请修改输入框文本，确认语种后点【更新】`
           `2.如需【返回当前进度】，请点enter键`
           
           <div>          
@@ -33,7 +33,7 @@ $schema: Dialog
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
-          【播放/更新】
+          【更新】
           </button>
           </div>
 
