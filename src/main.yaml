@@ -27,7 +27,7 @@ $schema: Dialog
           <button onclick="
           var mojiInput = document.getElementById('文字入力').value;
 
-          document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiInput + '&le=jap&type=2';
+          document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiInput + '&le=jp&type=2';
           
           音声合成.play();
 
@@ -36,13 +36,14 @@ $schema: Dialog
           
           ">【点我播放】</button>
           </div>
-          - <form>
-          <label>请选择语言</label>
-              <select>
-                <option value="jp">日语</option>
-                <option value="cn">汉语</option>
-                <option value="en">英语</option>
-              </select>
+
+          - <form id="get_lang">
+          <label>请选择语言：</label>
+          <select>
+            <option value="jp" checked>日本語</option>    
+            <option value="cn">汉语</option>
+            <option value="en">英语</option>
+          </select>
           </form>
 
           <p id="文字出力"><em>下方音频为：</em><strong><u>　　　　　</u></strong></p>
