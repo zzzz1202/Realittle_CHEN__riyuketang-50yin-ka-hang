@@ -33,7 +33,7 @@ $schema: Dialog
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
-          【更新】
+          【<u>更新</u>】
           </button>
           </div>
 
