@@ -18,20 +18,24 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - |
-          `请在下方输入日文，并点击播放键`
+          `请在下方输入/修改日文，并点击播放`
           <div>
-          <input type="text" id="文字入力"/>
-          <button onclick="document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + document.getElementById('文字入力').value + '&le=jap&type=2';音声合成.play()">【点我播放】</button>
+          <input type="text" id="文字入力" placeholder="请输入你想听的日语文本" 
+          value="日本語クラスへようこそ" />
+
+          <button onclick="
+          var mojiInput = document.getElementById('文字入力').value;
+
+          document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiInput + '&le=jap&type=2';
+          
+          音声合成.play();
+
+          document.getElementById('文字出力').innerHTML = '<em>下方音频为：</em><strong><u>' + mojiInput + '</u></strong>';
+          ">【点我播放】</button>
           </div>
 
+          <p id="文字出力"></p>
           <div><audio id="音声合成" controls autoplay/></div>
-
-
-        - |
-          <audio id="日本語" src="https://dict.youdao.com/dictvoice?audio=日本語&le=jap&type=2"/>             
-          <div><span id="start" onclick="日本語.play()">开始</span></div>
-          <div style="width: 100%;text-align: center;"><span style="cursor: pointer;" id="stop">暂停</span></div>
-          
 
         - |
           ### 请问「わ」的罗马音是？
