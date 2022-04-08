@@ -18,13 +18,14 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~ #对话格式
         - |
+          <a name="文字入力と音声合成"></a>
           `如需更新音频，请修改输入框文本，确认语种后点【播放/更新】`
           
-          <div>
+          <div>          
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入：日本語" value="日本語クラスへようこそ"/>
 
           <button name="jp" onclick="
-            var mojiInput = document.getElementById('文字入力')
+            var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
             var lang = mojiInput.lang;
             var langName = mojiInput.name;
@@ -41,7 +42,7 @@ $schema: Dialog
 
           <form>
               <label>请选择语言：</label>
-              <select onchange="
+              <select id="get_lang" onchange="
                   var selectValue = this.options[this.options.selectedIndex].value; 
                   var selectText = this.options[this.options.selectedIndex].text;
                   var mojiInput = document.getElementById('文字入力');
@@ -58,6 +59,8 @@ $schema: Dialog
                 <option value="es">Español</option>
               </select>
           </form>
+          
+          #### · 注：点enter键，可返回当前学习进度
 
         - |
           ### 请问「わ」的罗马音是？
@@ -89,14 +92,7 @@ $schema: Dialog
         谁: 若木娘 
         说: 
         - |
-          <script>
-          function showInput(){
-              var value = document.getElementById("textId").value;
-              document.getElementById("demo").innerHTML = "1" ;
-          }
-          </script>
-
-          <div>
+         <div>
           <ruby><rb>日本語</rb><rt>ni(ho n)go</rt></ruby>
           <ruby><rb>が</rb><rt>ga</rt></ruby>
           <ruby><rb>上手</rb><rt>(jo u)zu</rt></ruby>
@@ -113,78 +109,23 @@ $schema: Dialog
           <button type="button" onclick="showInput()">Click Me!</button>
 
           <audio src="https://openapi.youdao.com/ttsapi?voice=0&q=%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%8C%E4%B8%8A%E6%89%8B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84%EF%BC%81&salt=1647918284549&sign=42E11B446BD6E179884B8E09EE94DFBA&appKey=2423360539ba5632&langType=auto&speed=1.15&.mp3" controls autoplay/>
-          <p id="demo"></p>
-        - |
-          <button type="button"
-          onclick="document.getElementById('demo2').innerHTML = Date()">
-          点击这里来显示日期和时间
-          </button>
-
-          <p id="demo2"></p>
 
         - |
-          <p id="demo1">JavaScript 能够改变 HTML 内容。</p>
+          <div>
+          <a href="#文字入力と音声合成" onclick="
 
-          <button type="button" onclick='document.getElementById("demo2").innerHTML = "<u>Hello JavaScript!</u>"'>点击我！</button>
-
-        - |
-          <!DOCTYPE html>
-          <html>
-          <body>
-
-          <input name="money" type="number" placeholder="税前工资"><br>
-          <button onclick="calc()">计算</button>
-          <div id="ruomu"></div>
-
-          <script>
-          function calc() {
-              // Math.random()
-              // Math.floor()
-              var input = document.getElementsByName('money')[0]
-              // 获取输入框中的数据
-              value  =input.value
-              // 转换成整数parseInt()或者小数parseFloat()
-              value = parseInt(value)
-              // 计算五险一金,计算税额 显示缴纳税额/五险一金/到手工资
-              document.getElementById("ruomu").innerText = '税后工资:'+(value*0.8)
-          }
-          </script>
-
-          </body>
-          </html>
-    - 沙盒: 
-        代码: |
-          from IPython.display import display, HTML
-
-          html = '''
-            <!DOCTYPE html>
-            <html>
-            <body>
-
-            <input name="money" type="number" placeholder="税前工资"><br>
-            <button onclick="calc()">计算</button>
-            <div></div>
-
-            <script>
-            function calc() {
-                // Math.random()
-                // Math.floor()
-                var input = document.getElementsByName('money')[0]
-                // 获取输入框中的数据
-                value  =input.value
-                // 转换成整数parseInt()或者小数parseFloat()
-                value = parseInt(value)
-                // 计算五险一金,计算税额 显示缴纳税额/五险一金/到手工资
-                document.getElementsByTagName('div')[0].innerText = '税后工资:'+(value*0.8)
-            }
-            </script>
-
-            </body>
-            </html>
-          '''
-
-          display(HTML(html))
-
+            var mojiInput = document.getElementById('文字入力');
+            mojiInput.value = 'ありがとう';
+            mojiInput.lang = 'jp';
+            mojiInput.name = '日本語'; 
+            mojiInput.placeholder = '请输入：' + mojiInput.name;
+            alert('已跳转至【语音合成】处');
+            var get_lang = document.getElementById('get_lang');
+            get_lang.options[0].selected = true;
+          ">
+          点我回到【语音合成】，并自动输入「ありがとう」
+          </a>
+          </div>
 
 
     - 卡片:
