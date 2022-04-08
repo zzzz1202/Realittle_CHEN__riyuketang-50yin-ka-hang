@@ -20,6 +20,7 @@ $schema: Dialog
         - |
           <a name="文字入力と音声合成"></a>
           `如需更新音频，请修改输入框文本，确认语种后点【播放/更新】`
+          ` · 注：点enter键，可返回当前学习进度`
           
           <div>          
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入：日本語" value="日本語クラスへようこそ"/>
@@ -60,7 +61,7 @@ $schema: Dialog
               </select>
           </form>
           
-          #### · 注：点enter键，可返回当前学习进度
+
 
         - |
           ### 请问「わ」的罗马音是？
