@@ -30,25 +30,33 @@ $schema: Dialog
         - 你好
         - |
           <a name="文字入力と音声合成"></a>
-          `1.如需更新音频，请修改输入框文本，确认语种后点【更新】`
+          `1.如需更新音频，请修改输入框文本，确认语种后点【更新】，显示enter键`
           `2.如需【返回当前进度】，请点enter键`
           <button onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
-          【hide】</button>
+          【点我隐藏enter键】</button>
           <div>          
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語クラスへようこそ"/>
 
           <button 
           onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
           onmouseout="document.getElementById('音声合成ボタン').style='color:black';"
-          onclick="
-            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
+
+          onclick="            
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
             var lang = mojiInput.lang;
             var langName = mojiInput.name;
+
+            if (mojiValue != ''){
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
-            document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';">
+            document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
+            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
+
+            }else{
+              alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');
+            }
+          ">
           <strong id="音声合成ボタン">【<u>更新</u>】</strong>
           </button>
 
