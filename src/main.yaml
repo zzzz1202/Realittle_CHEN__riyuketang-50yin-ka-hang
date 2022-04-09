@@ -42,6 +42,7 @@ $schema: Dialog
             });
           ">你好</div>
         - |
+        - |
           <a name="文字入力と音声合成"></a>
           <div style="font-size:15px">1.如需更新音频，请修改输入框文本，确认语种后点【更新】<strong style="color:red">(设计构思：初次点击才能显示enter键)</strong>
           <p>2.如需【返回当前进度】，请点enter键</p></div>
