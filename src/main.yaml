@@ -40,7 +40,7 @@ $schema: Dialog
           onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
           onmouseout="document.getElementById('音声合成ボタン').style='color:black';"
           onclick="
-            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='block';
+            document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
             var lang = mojiInput.lang;
