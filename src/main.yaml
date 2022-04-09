@@ -27,11 +27,12 @@ $schema: Dialog
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
-        - 你好
+        - |
+          你好
         - |
           <a name="文字入力と音声合成"></a>
-          `1.如需更新音频，请修改输入框文本，确认语种后点【更新】，显示enter键`
-          `2.如需【返回当前进度】，请点enter键`
+          <div style="font-size:15px">1.如需更新音频，请修改输入框文本，确认语种后点【更新】<strong style="color:red">(设计构思：初次点击才能显示enter键)</strong>
+          <p>2.如需【返回当前进度】，请点enter键</p></div>
           <button onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
           【点我隐藏enter键】</button>
           <div>          
