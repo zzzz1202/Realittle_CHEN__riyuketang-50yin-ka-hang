@@ -28,12 +28,24 @@ $schema: Dialog
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
         - |
-          你好
+          <div onclick="
+            var sys_enter = document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0];
+            var tts_btn = document.getElementById('音声合成ボタン');
+            var tts_result = document.getElementById('文字出力')
+            sys_enter.addEventListener("keydown", function(event) {
+                event.preventDefault();
+                if (event.keyCode === 13 ) {
+                    if (tts_btn.style.display === 'block' && tts_result.text === '当前音频：无'){
+                        document.getElementById('hide_enter').click();
+                    } 
+                }
+            });
+          ">你好</div>
         - |
           <a name="文字入力と音声合成"></a>
           <div style="font-size:15px">1.如需更新音频，请修改输入框文本，确认语种后点【更新】<strong style="color:red">(设计构思：初次点击才能显示enter键)</strong>
           <p>2.如需【返回当前进度】，请点enter键</p></div>
-          <button onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
+          <button id="hide_enter" onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
           【点我隐藏enter键】</button>
           <div>          
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語クラスへようこそ"/>
