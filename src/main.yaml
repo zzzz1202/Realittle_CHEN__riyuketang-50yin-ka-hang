@@ -29,7 +29,7 @@ $schema: Dialog
         说:
         - |
           <div id="test_ruomu" onclick="
-          var input = prompt('请输入~'); 
+          var input = confirm('请输入~'); 
           var test = document.getElementById('test_ruomu');
           test.innerHTML = '你刚刚输入了：' + input;
           ">我在这里</div>
