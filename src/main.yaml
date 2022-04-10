@@ -32,7 +32,10 @@ $schema: Dialog
           var input = confirm('请输入~'); 
           var test = document.getElementById('test_ruomu');
           test.innerHTML = '你刚刚输入了：' + input;
+          document.getElementsByTagName('h1')[1].style = 'display:none'
           ">我在这里</div>
+          # 111
+          <iframe height="900px" width="500px" src="https://scau-ruomu-japanese-learning.gitee.io/test_pages">
 
         - |
           <a name="文字入力と音声合成"></a>
