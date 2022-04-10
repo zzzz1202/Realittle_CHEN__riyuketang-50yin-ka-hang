@@ -34,47 +34,40 @@ $schema: Dialog
           test.innerHTML = '你刚刚输入了：' + input;
           document.getElementsByTagName('h1')[1].style = 'display:none'
           ">我在这里</div>
-          # 111
+
+          <button id="hide_enter" onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
+          【点我隐藏enter键】</button>
+
           <iframe height="900px" width="500px" src="https://scau-ruomu-japanese-learning.gitee.io/test_pages">
+
 
         - |
           <a name="文字入力と音声合成"></a>
-          <div style="font-size:15px">1.如需更新音频，请修改输入框文本，确认语种后点【更新】<strong style="color:red">(设计构思：初次点击才能显示enter键)</strong>
-          <p>2.如需【返回当前进度】，请点enter键</p></div>
-          <button id="hide_enter" onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
-          【点我隐藏enter键】</button>
-          <div>          
+          <div style="font-size:15px">1.如需更新音频，请修改输入框文本，确认语种后点【更新】
+          <p>2.如需【返回当前进度】，请点enter键</p></div>          
+          <div>
           <input type="text" id="文字入力" name="日本語" lang="jp" placeholder="请输入语种：日本語" value="日本語クラスへようこそ"/>
-
           <button 
           onmouseover="document.getElementById('音声合成ボタン').style='color:red';"
           onmouseout="document.getElementById('音声合成ボタン').style='color:black';"
-
           onclick="            
             var mojiInput = document.getElementById('文字入力');
             var mojiValue = mojiInput.value;
             var lang = mojiInput.lang;
             var langName = mojiInput.name;
-
             if (mojiValue != ''){
             document.getElementById('音声合成').src = 'https://dict.youdao.com/dictvoice?audio=' + mojiValue + '&le='+ lang +'&type=2';            
             音声合成.play();
             document.getElementById('文字出力').innerHTML = '<em>当前音频(' + langName +')：</em><p><strong><u>' + mojiValue + '</u></strong></p>';
             document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style='{display:block;align:center}';
-
             }else{
-              alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');
-            }
-          ">
+              alert('输入框不能留空，否则无法生成音频\n\nby：AI交互日语课团队');}">
           <strong id="音声合成ボタン">【<u>更新</u>】</strong>
           </button>
-
           </div>
 
           - <p id="文字出力"><em>当前音频：无</em></p>
-          
           <audio id="音声合成" controls autoplay/>
-
           <form>
               <label>请选择语种：</label>
               <select id="get_lang" onchange="
