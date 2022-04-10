@@ -28,7 +28,11 @@ $schema: Dialog
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
         说:
         - |
-          <div onclick="prompt('请输入~');">我在这里</div>
+          <div id="test_ruomu" onclick="
+          var input = prompt('请输入~'); 
+          var test = document.getElementById('test_ruomu');
+          test.innerHTML = '你刚刚输入了：' + input;
+          ">我在这里</div>
 
         - |
           <a name="文字入力と音声合成"></a>
