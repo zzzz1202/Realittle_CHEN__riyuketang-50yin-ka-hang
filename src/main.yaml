@@ -18,11 +18,14 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~
 
-        名词解释:
-        - 名词: 若木娘
-          解释: |
-            若木日语社的吉祥物
-            <audio src="https://dict.youdao.com/dictvoice?audio=大家好，我是若木娘，是日语社的吉祥物&le=cn&type=2" controls/>
+            <button onclick="
+            myAudio = document.getElementById('selfintro');
+            myAudio.currentTime = 2;
+            myAudio.play();">
+            点我！！！
+            </button>
+
+            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=大家好，我是若木娘，是日语社的吉祥物&le=cn&type=2" controls/>
             
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
