@@ -18,14 +18,14 @@ $schema: Dialog
         说:
         - hi, 我是若木娘。咱们又见面了~
 
-            <button onclick="
-            myAudio = document.getElementById('selfintro');
+            **<button onclick="
+            var myAudio = document.getElementById('selfintro');
             myAudio.currentTime = 2;
-            myAudio.play();">
+            myAudio.play(currentTime = 2);">
             点我！！！
-            </button>
+            </button>**
 
-            <audio id="selfintro" src="https://dict.youdao.com/dictvoice?audio=大家好，我是若木娘，是日语社的吉祥物&le=cn&type=2" controls/>
+            <audio id="selfintro" onprogress src="https://dict.youdao.com/dictvoice?audio=大家好，我是若木娘，是日语社的吉祥物&le=cn&type=2" controls/>
             
     - 发言:
         谁: 若木娘  #人物一定要对应上方人物列表中的人物
@@ -38,7 +38,7 @@ $schema: Dialog
           document.getElementsByTagName('h1')[1].style = 'display:none'
           ">我在这里</div>
 
-          <button id="hide_enter" onclick="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
+          <button id="hide_enter" onload="document.getElementsByClassName('flex-2 h-full active:bg-gray-200 rounded-md flex items-center')[0].style.display='none';">
           【点我隐藏enter键】</button>
 
           <iframe height="900px" width="500px" src="https://scau-ruomu-japanese-learning.gitee.io/test_pages">
